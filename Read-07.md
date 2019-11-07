@@ -6,8 +6,8 @@
 ###How I explained REST to my brother https://gist.github.com/brookr/5977550
 [Documentation for SuperAgent](https://visionmedia.github.io/superagent/)
 
-### API Keys
-# Request a personal API key from the following APIs and save them in a secure place
+## API Keys
+### Request a personal API key from the following APIs and save them in a secure place
 **Google Maps and Geocoding API Docs **
 **Dark Sky API Docs**
 **Yelp API Docs**
