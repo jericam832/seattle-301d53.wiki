@@ -1,10 +1,11 @@
 I completed the [CSS Grid Garden](https://cssgridgarden.com/)
 
 # Regular Expressions (Regex)
-Regular expressions (regex or regexp) are extremely useful in extracting information from any text by searching for one or more matches of a specific search pattern (i.e. a specific sequence of ASCII or unicode characters). 
-
-`Basic topics
-Anchors — ^ and $
+Regular expressions (regex or regexp) are extremely useful in extracting information from any text by searching for one or more matches of a specific search pattern (i.e. a specific sequence of ASCII or unicode characters).
+ 
+## Basic topics
+### Anchors — ^ and $
+`
 ^The        matches any string that starts with The -> Try it!
 end$        matches a string that ends with end
 ^The end$   exact string match (starts and ends with The end)
@@ -25,7 +26,8 @@ Character classes — \d \w \s and .
 \d         matches a single character that is a digit -> Try it!
 \w         matches a word character (alphanumeric character plus underscore) -> Try it!
 \s         matches a whitespace character (includes tabs and line breaks)
-.          matches any character -> Try it!`
+.          matches any character -> Try it!
+`
 
 ## Usage 
 * data validation (for example check if a time string i well-formed)
