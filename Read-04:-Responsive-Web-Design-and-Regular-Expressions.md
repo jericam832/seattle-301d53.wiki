@@ -14,7 +14,7 @@ Regular expressions (regex or regexp) are extremely useful in extracting informa
 
 **roar        matches any string that has the text roar in it**
 
-**Quantifiers — * + ? and {}**
+### Quantifiers — * + ? and {}
 
 **abc*        matches a string that has ab followed by zero or more c -> Try it!**
 
