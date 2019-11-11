@@ -47,3 +47,8 @@ To begin with, using EJS as templating engine we need to install EJS using given
 * %> Plain ending tag
 * -%> Trim-mode ('newline slurp') tag, trims following newline
 * _%> ‘Whitespace Slurping’ ending tag, removes all whitespace after it
+
+Resources:
+https://scotch.io/tutorials/use-ejs-to-template-your-node-application
+https://scotch.io/tag/node
+https://www.geeksread.com/what-is-ejs-html-page-using-nodejs-express-framework/
